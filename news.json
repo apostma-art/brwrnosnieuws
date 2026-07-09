@@ -1,0 +1,12 @@
+{
+  "source": "https://feeds.nos.nl/nosnieuwsalgemeen",
+  "generatedAt": "2026-07-09T00:00:00.000Z",
+  "items": [
+    {
+      "title": "Voorbeeld: nieuws wordt automatisch geladen na het uitvoeren van GitHub Actions",
+      "link": "https://nos.nl/",
+      "pubDate": "Thu, 09 Jul 2026 00:00:00 +0200",
+      "guid": "voorbeeld"
+    }
+  ]
+}

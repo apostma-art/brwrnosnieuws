@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NOS Headlines Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="dashboard">
+    <header class="header">
+      <div>
+        <h1>NOS Nieuws</h1>
+        <p id="updated">Laden...</p>
+      </div>
+      <div class="live-dot" aria-label="Live"></div>
+    </header>
+
+    <section id="news" class="news-list" aria-live="polite"></section>
+
+    <footer class="footer">
+      Bron: NOS RSS • Automatisch bijgewerkt
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
